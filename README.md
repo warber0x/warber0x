@@ -17,6 +17,9 @@
 </div>
 <br />
 
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=warber0x&theme=radical&show_icons=true&hide_border=true&count_private=true)
+![GitHub Stats](https://github-readme-stats.vercel.app/api/top-langs/?username=warber0x&theme=radical&show_icons=true&hide_border=true&layout=compact)
+
 Hey there! I'm a developer and enthusiastic security researcher. I just love computers, IoT devices, and electronics. My true joy lies in the art of hacking, sharing knowledge, and the endless cycle of learning. I am also a strong "King of fighters 98" player, and a good guitarist.
 
 ### Thinks that I love to do:<br>
