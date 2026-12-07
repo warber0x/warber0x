@@ -20,10 +20,10 @@
 Hey there! I'm a developer and enthusiastic security researcher. I just love computers, IoT devices, and electronics. My true joy lies in the art of hacking, sharing knowledge, and the endless cycle of learning. I am also a strong "King of fighters 98" player, and a good guitarist.
 
 ### Things that I love to do:<br>
-💻 C/C++ & Low level programming <br>
+💻 C/C++ Assembly and Low level programming <br>
 🪲 Bug hunting <br>
 🔬 Reverse Engineering <br>
 📖 Reading
 
 ### Favorite languages:
-C/C++, Python, Golang
+C/C++, Assembly, Python, Golang
